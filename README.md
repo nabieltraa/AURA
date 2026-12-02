@@ -40,7 +40,7 @@ AURA juga dirancang dengan memperhatikan aspek aksesibilitas, khususnya bagi pen
 AURA menggunakan pendekatan Clean Architecture dengan pola MVVM dan pembagian menjadi tiga layer utama.
 
 ```text
-com.zuhdiarifazizi.projectakhirpapb/
+projectakhirpapb/
 │
 ├── domain/
 │   ├── model/
