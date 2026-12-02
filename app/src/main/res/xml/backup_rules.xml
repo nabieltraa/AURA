@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="database" path="aura_local.db" />
+    <exclude domain="database" path="aura_local.db-shm" />
+    <exclude domain="database" path="aura_local.db-wal" />
+    <exclude domain="file" path="clothing-images" />
+</full-backup-content>
