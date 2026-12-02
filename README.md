@@ -71,15 +71,6 @@ projectakhirpapb/
 - `data`: Implementasi repository, database, AI, serta integrasi perangkat.
 - `ui`: Antarmuka aplikasi, ViewModel, UiState, dan navigasi.
 
-## Anggota Kelompok
-
-| Nama | NIM | Tanggung Jawab |
-|---|---|---|
-| Khansa Nabilah Sukendro | 225150207111078 | Voice Interaction System dan UI/UX |
-| Nabiel Tatra Edy Firdaus | 235150207111059 | Pick Outfit, History & Outfit Rotation, UI/UX |
-| Alif Kusuma Fauzan | 245150201111051 | Voice Interaction System dan Perancangan |
-| Zuhdi Arif Azizi | 245150207111095 | Manage Clothes dan Arsitektur Proyek |
-
 ## Persyaratan
 
 Sebelum menjalankan proyek, pastikan perangkat pengembangan telah memiliki:
